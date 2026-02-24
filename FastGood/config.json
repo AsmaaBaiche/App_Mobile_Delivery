@@ -1,0 +1,9 @@
+{
+    "appwriteEndpoint": "https://fra.cloud.appwrite.io/v1",
+    "appwriteProjectId": "68a1c2e80002397e555a",
+    "mainDatabaseId": "671a5178001dbf2ebecd",
+    "collections": {
+      "userAuth": "671a518d002c1b90304c",
+      "errorLogs": "672bb71d000dd6e0ad0b"
+    }
+  }
